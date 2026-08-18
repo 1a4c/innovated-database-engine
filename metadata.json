@@ -1,0 +1,6 @@
+{
+  "name": "6G Whale-Scale Streaming Memory Persistence",
+  "description": "流式記憶體持久化架構 (Streaming Memory-First Persistence) 互動實驗室：結合 6G 通訊協定直通 I/O 層、跨節點交叉匹配 (Crossover Matched) 瞬時會話同步、殘留熱度排序 (Remanence-Ordered) 分層存儲與零拷貝 (Zero-Copy) 吞吐引擎。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
